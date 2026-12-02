@@ -11,6 +11,19 @@
 ============================================================
 */
 
+-- Drop and recreate the FalconWorksDW database
+
+USE master;
+GO
+
+IF EXISTS (SELECT 1 FROM sys.databases WHERE name = 'FalconWorksDW')
+BEGIN
+	ALTER DATABASE FalconWorksDW SET SINGLE_USER WITH ROLLBACK IMMEDIATE;
+
+	DROP DATABASE FalconWorksDW;
+END;
+GO
+ 
 -- Create the data warehouse database
 CREATE DATABASE FalconWorksDW;
 GO
