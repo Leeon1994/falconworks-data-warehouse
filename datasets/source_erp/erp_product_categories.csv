@@ -1,0 +1,25 @@
+category_code,category_name,subcategory_name,maintenance_required
+SF_HE,Safety Equipment,Helmets, no  
+SF_GL,Safety Equipment,Gloves,No
+SF_EY,Safety Equipment,Eye Protection,No
+SF_RE,Safety Equipment,Respirators,Yes
+FR_EX,Fire Protection,Extinguishers, yes  
+FR_AL,Fire Protection,Alarms,Yes
+FR_HO,Fire Protection,Hoses,Yes
+FR_SP,Fire Protection,Sprinklers,Yes
+TL_HA,Tools,Hand Tools,No
+TL_PO,Tools,Power Tools, yes  
+TL_ME,Tools,Measuring Tools,Yes
+TL_CU,Tools,Cutting Tools, no  
+EL_CA,Electrical,Cables,No
+EL_SW,Electrical,Switchgear,Yes
+EL_LI,Electrical,Lighting,No
+EL_CO,Electrical,Connectors,No
+MC_PU,Machinery,Pumps,Yes
+MC_GE,Machinery,Generators,Yes
+MC_MO,Machinery,Motors,Yes
+MC_BE,Machinery,Bearings,No
+PL_VA,Plumbing,Valves,Yes
+PL_PI,Plumbing,Pipes,No
+PL_FI,Plumbing,Fittings,No
+PL_SE,Plumbing,Seals,No
